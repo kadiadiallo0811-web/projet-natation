@@ -1,0 +1,115 @@
+Style @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 5%;
+    text-align: center;
+}
+
+/* DÉGRADÉS */
+.bg-vif {
+    background: linear-gradient(135deg, #a2d2ff 0%, #48cae4 100%);
+}
+
+#accueil {
+    background: linear-gradient(rgba(0, 40, 85, 0.7), rgba(0, 8, 20, 0.8)), url('piscine.jpg') no-repeat center center / cover;
+    background-attachment: fixed;
+}
+
+#footer {
+    background: radial-gradient(circle at center, #002855 0%, #000814 100%);
+    color: #94d2bd;
+}
+
+/* TEXTES & GLASS */
+h1,
+h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+.glass-text {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    padding: 35px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    max-width: 900px;
+    line-height: 1.8;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: 0.3s;
+}
+
+/* MUR ATHLÈTES */
+.wall-athletes {
+    display: flex;
+    width: 100%;
+    height: 55vh;
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+.card-athlete {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    transition: flex 0.8s ease;
+}
+
+.card-athlete:hover {
+    flex: 2.5;
+}
+
+.photo-carree {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.7s;
+}
+
+.name-overlay {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* BOUTONS */
+.nav-btn {
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid;
+    padding: 12px 35px;
+    border-radius: 50px;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.nav-btn:hover {
+    background: white;
+    color: #003566 !important;
+    transform: scale(1.05);
+}
